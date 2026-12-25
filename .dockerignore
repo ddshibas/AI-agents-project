@@ -1,0 +1,8 @@
+.git
+.venv
+__pycache__
+*.py[cod]
+shop.db
+eval-results*.txt
+traces.jsonl
+.env
